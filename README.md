@@ -251,6 +251,7 @@ If you are interested in joining <a href="http://devopslinks.com">DevOpsLinks</a
 [Kanban] <a href="http://www.everydaykanban.com/what-is-kanban/" target="_blank">W</a><a href="http://www.everydaykanban.com/what-is-kanban/" target="_blank">hat is Kanban ?</a>
 
 ## Kubernetes
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 [Kubernetes][Ansible][TerraForm] <a href="http://solinea.com/blog/deploying-kubernetes-ansible-terraform">Deploying Kubernetes with Ansible and Terraform</a>
 
